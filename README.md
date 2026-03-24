@@ -1,2 +1,6 @@
-# TC2004B_101_Practica
-Practica de GitHub
+# TC2004B\_101\_Practica
+
+Practica de GitHub	
+
+\- \[Alejandro Manducano](profiles/AlejandroM.md) - Estudiante
+

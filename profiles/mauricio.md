@@ -1,23 +1,22 @@
-# Mauricio González Soto
+# Diego Raul Morales Acero
 
-**Rol:** Profesor de TC2004B grupo 201
-**Especialidad:** Estadistica Bayesiana, Filosofía de la Probabilidad, Machine Learning, Data Science
+**Rol:** Alumno de TC2004B grupo 201
+**Matricula:** A01831732
 
-## Sobre mí
-Matemático por el ITAM, 
-Mtro en Data Science por el ITAM
-PhD en CS por el INAOE. 
-Postdoc Universidad de Viena
-Profesor de planta en el Tec de Monterrey.
+## ¿Por qué me interesa Data Science?
+- Amplio mercado laboral
+- Interes por inteligencia artificial
+- Interes en los datos y como manejarlos
 
-## Tech Stack
+## Herramientas
 - Python, R
 - scikit-learn, PyTorch
-- Git, LaTeX
+- Git
+- Pandas, numpy
 
 ## Fun Fact
-Reprobé el examen de admisión al kinder
+Me enseñaron a programar en papel
 
 ## Links
-- GitHub: [@mauriciogs99](https://github.com/mauriciogs99)
-- Email: mauricio.gonzalez.soto@tec.mx
+- GitHub: [@diegoraulma](https://github.com/diegoraulma)
+- Email: diegoraulma@gmail.com

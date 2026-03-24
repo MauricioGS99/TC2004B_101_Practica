@@ -1,2 +1,1 @@
-# TC2004B_101_Practica
-Practica de GitHub
+## - [Sebastian](profiles/sebastian_chavez.md) - Estudiante

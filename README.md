@@ -1,2 +1,2 @@
 # TC2004B_101_Practica
-Practica de GitHub
+- [@diegoesparzaaaa -hue](profiles/diegoesparzaaaa-hue.md) - Estudiante

@@ -1,23 +1,8 @@
-# Mauricio González Soto
+Nombre: Adrian David Paez Parra
 
-**Rol:** Profesor de TC2004B grupo 201
-**Especialidad:** Estadistica Bayesiana, Filosofía de la Probabilidad, Machine Learning, Data Science
+Matricula: A00842372
 
-## Sobre mí
-Matemático por el ITAM, 
-Mtro en Data Science por el ITAM
-PhD en CS por el INAOE. 
-Postdoc Universidad de Viena
-Profesor de planta en el Tec de Monterrey.
+Por qué te interesa DS? : Por la gran aplicabilidad que tiene y o valioso que puede ser el obtener información de esto
 
-## Tech Stack
-- Python, R
-- scikit-learn, PyTorch
-- Git, LaTeX
+Herramientas: He usado un poco GitHub.
 
-## Fun Fact
-Reprobé el examen de admisión al kinder
-
-## Links
-- GitHub: [@mauriciogs99](https://github.com/mauriciogs99)
-- Email: mauricio.gonzalez.soto@tec.mx

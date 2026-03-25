@@ -1,2 +1,1 @@
-# TC2004B_101_Practica
-Practica de GitHub
+[Omar Arzaga](profiles/omar.md) - Estudiante

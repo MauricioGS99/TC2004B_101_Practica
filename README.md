@@ -1,2 +1,2 @@
-# TC2004B_101_Practica
-Practica de GitHub
+- [Rafael Fúnez](profiles/RafaelFunez.md) - Estudiante
+

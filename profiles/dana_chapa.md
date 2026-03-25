@@ -1,0 +1,5 @@
+- Dana Paula Chapa Ortiz
+- A01286425
+- Me interesa el Data Science porque es un mundo muy grande que evoluciona constantemente y es muy útil para casi que cualquier ámbito en la vida.
+- Herramientas: Python, C++, Rstudio, Matlab y Excel.
+- Fun fact: Nunca me he roto un hueso.
